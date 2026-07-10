@@ -1,0 +1,61 @@
+#fsv-panel {
+  margin-top: 12px;
+  padding: 14px;
+  border: 1px solid #30404c;
+  border-radius: 6px;
+  background: #111923;
+  color: #dce6ef;
+}
+
+#fsv-panel.fsv-hidden {
+  display: none;
+}
+
+.fsv-title {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.fsv-visualizer {
+  position: relative;
+  height: 180px;
+  border: 1px solid #41505c;
+  border-radius: 6px;
+  background: linear-gradient(to bottom, #182431, #0d131b);
+  overflow: hidden;
+}
+
+.fsv-center-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.fsv-moving-bar {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  height: 8px;
+  border-radius: 999px;
+  background: #4aa3ff;
+  transform: translateY(-50%);
+  transition: top 40ms linear;
+  box-shadow: 0 0 10px rgba(74, 163, 255, 0.8);
+}
+
+.fsv-info {
+  margin-top: 8px;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.fsv-error {
+  color: #ff8a8a;
+}
+
+.fsv-nav-button {
+  cursor: pointer;
+}

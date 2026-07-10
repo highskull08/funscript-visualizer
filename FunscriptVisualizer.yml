@@ -1,0 +1,9 @@
+name: FunscriptVisualizer
+description: Visualise les funscripts associés aux scènes directement dans la page scène.
+version: 0.1.0
+
+ui:
+  javascript:
+    - funscript-visualizer.js
+  css:
+    - funscript-visualizer.css
